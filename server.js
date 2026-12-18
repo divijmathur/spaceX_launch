@@ -1,6 +1,6 @@
 const express = require('express');
 const axios = require('axios');
-const graphqlHTTP = require('express-graphql');
+const { graphqlHTTP } = require('express-graphql');
 const schema = require('./schema');
 const app = express();
 const cors = require('cors');
